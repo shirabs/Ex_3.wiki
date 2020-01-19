@@ -22,7 +22,6 @@ The robots in the second type of game move alone without having to tell them whe
 ## **Main class on project.**
 * MyGameGUI
 * Graph_Algo
-* StdDraw
 * SimpleGameClient 
 
 ***
