@@ -3,6 +3,8 @@ A task that deals with data structures and algorithms for a weighted graph.
 
 The main goal of the assignment is to develop logic for a game in which robots perform a motion on a weighted graph.
 ***
+![](![Untitled](https://user-images.githubusercontent.com/57942253/72687940-8200f000-3b0b-11ea-978d-a370afa3b201.png))
+***
 The frame of this project based on Ex_2 project that give us structure of weighted graph.
 
 Link to Ex_2 project:https://github.com/shirabs/Ex_2.wiki.git
