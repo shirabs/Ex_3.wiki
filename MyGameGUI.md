@@ -4,10 +4,10 @@
 * private game_service game;-server of the game.
 * private oop_graph g;-here we save the graph
 * private List<Fruit> f=new ArrayList<Fruit>();-list of fruit that update.
-* double xmin=Double.MAX_VALUE;
-* double xmax=Double.MIN_VALUE;
-* double ymin=Double.MAX_VALUE;
-* double ymax=Double.MIN_VALUE;
+* double xmin=Double.MAX_VALUE;- use in function scale.
+* double xmax=Double.MIN_VALUE;- use in function scale.
+* double ymin=Double.MAX_VALUE;- use in function scale.
+* double ymax=Double.MIN_VALUE;- use in function scale.
 ***
 ## **Constructor**
 ![](https://i0.wp.com/mytoshika.com/blog/wp-content/uploads/2019/06/java-constructor.png?fit=500%2C325&ssl=1)
