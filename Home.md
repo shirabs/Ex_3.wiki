@@ -1,0 +1,1 @@
+## This game based on the Maze of Waze structure.
