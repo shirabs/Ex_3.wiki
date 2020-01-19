@@ -1,7 +1,27 @@
+## **This class restat graph and display and run the game**
+## [public class MyGameGUI](https://github.com/shirabs/Ex_3/blob/a1cdae991d9a723f27e989565523618063677b51/src/gameClient/MyGameGUI.java#L34)
+
+* private game_service game;-server of the game.
+* private oop_graph g;-here we save the graph
+* private List<Fruit> f=new ArrayList<Fruit>();-list of fruit that update.
+* double xmin=Double.MAX_VALUE;
+* double xmax=Double.MIN_VALUE;
+* double ymin=Double.MAX_VALUE;
+* double ymax=Double.MIN_VALUE;
+***
+## **Constructor**
+![](https://i0.wp.com/mytoshika.com/blog/wp-content/uploads/2019/06/java-constructor.png?fit=500%2C325&ssl=1)
+## [public MyGameGUI()](https://github.com/shirabs/Ex_3/blob/a1cdae991d9a723f27e989565523618063677b51/src/gameClient/MyGameGUI.java#L44)
+The constructoe gives choice if we want to play in manual or automatic mode.
 ***
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxytADdaLq1E5-6azZ1EcJGoZec-t0BwJWINvhY78tHI8SE8aTrw&s)
 ***
+## [private void initGame()](https://github.com/shirabs/Ex_3/blob/a1cdae991d9a723f27e989565523618063677b51/src/gameClient/MyGameGUI.java#L56)
 
+Draw the frame.
+## [private void guiGame()](https://github.com/shirabs/Ex_3/blob/a1cdae991d9a723f27e989565523618063677b51/src/gameClient/MyGameGUI.java#L63)
+
+Draw the fruit and the robot.
 ## [private void drowFruit()](https://github.com/shirabs/Ex_3/blob/4c6bef414e7d8f5a8006c30e0d5e7d3552109932/src/gameClient/MyGameGUI.java#L56)
 
 Draw the fruit on the graph.
