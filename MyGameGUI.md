@@ -8,12 +8,14 @@
 * double xmax=Double.MIN_VALUE;- use in function scale.
 * double ymin=Double.MAX_VALUE;- use in function scale.
 * double ymax=Double.MIN_VALUE;- use in function scale.
-![](https://i.imgur.com/sLHxsN6.png)
 ***
 ## **Constructor**
 ![](https://i0.wp.com/mytoshika.com/blog/wp-content/uploads/2019/06/java-constructor.png?fit=500%2C325&ssl=1)
 ## [public MyGameGUI()](https://github.com/shirabs/Ex_3/blob/a1cdae991d9a723f27e989565523618063677b51/src/gameClient/MyGameGUI.java#L44)
 The constructoe gives choice if we want to play in manual or automatic mode.
+
+**Example:**
+![](https://i.imgur.com/sLHxsN6.png)
 ***
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxytADdaLq1E5-6azZ1EcJGoZec-t0BwJWINvhY78tHI8SE8aTrw&s)
 ***
