@@ -9,6 +9,8 @@ Link to Ex_2 project:https://github.com/shirabs/Ex_2.wiki.git
 
 In addition we used StdDraw Class that allows us to draw Maze of Waze game.
 ***
+![](https://i.imgur.com/AJdai3U.png)
+***
 ## **Game details**
 In our game there are 23 stages which we want to place a set of robots at each stage.
 
