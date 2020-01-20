@@ -8,6 +8,7 @@
 * double xmax=Double.MIN_VALUE;- use in function scale.
 * double ymin=Double.MAX_VALUE;- use in function scale.
 * double ymax=Double.MIN_VALUE;- use in function scale.
+![](https://i.imgur.com/sLHxsN6.png)
 ***
 ## **Constructor**
 ![](https://i0.wp.com/mytoshika.com/blog/wp-content/uploads/2019/06/java-constructor.png?fit=500%2C325&ssl=1)
